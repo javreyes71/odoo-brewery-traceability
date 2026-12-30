@@ -1,0 +1,9 @@
+pgdata/
+ollama_data/
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.log
+.DS_Store
